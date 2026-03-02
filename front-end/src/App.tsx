@@ -4,7 +4,7 @@ import teams from './CollegeBasketballTeams.json' // import teams from json file
 
 // WELCOME FUNCTION
 function Welcome(){
-  return <h1>Welcome to my Jeremy Richards's College Basketball Page!</h1>
+  return <h1>Welcome to Jeremy Richards's NCAA College Basketball Team Directory!</h1>
 }
 
 // TEAM CARD FUNCTION
